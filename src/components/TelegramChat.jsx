@@ -1,0 +1,75 @@
+// import "./css/TelegramChat.css";
+import Telegram from "./Telegram";
+
+const TelegramChat = () => {
+  return (
+    <div style={{ width: "40%", marginLeft:"56.8rem" }}>
+      <Telegram
+        img1="src/assets/image1.jpeg"
+        h3="Ladies Corner with Dr.Uzy"
+        p1="624 members, 80 online"
+        Date1="September 27"
+        Notify1="Tiwa joined the group via invite link"
+        Date2="September 28"
+        Notify2="Ola joined the group via invite link"
+        img2="src/assets/WhatsApp Image 2026-10-29 at 7.21.22 PM.jpeg"
+        h4="Winifred"
+        p2="Hi guys. Please has the main group been disabled? I can't find
+                it again."
+        time="07:27"
+        img89="src/assets/coffeelady.jpeg.avif"
+        h4name="Damilola"
+        p3="Hello everyone! Please, I want to ask a question."
+        time1="08:30"
+        Notify5="Tolu joined the group via invite link"
+        Date3="October 1"
+        Notify6="Kemi joined the group via invite link"
+        img3="src/assets/WhatsApp Image 2026-10-29 at 7.23.47 PM.jpeg"
+        h43="Esther"
+        p23="Hello ladies, I hope we are all having a wonderful day."
+        time3="09:20"
+        img50="src/assets/WhatsApp Image 2026-10-29 at 7.22.09 PM.jpeg"
+        h4name3="Favour"
+        p33="Please, I would like to know when our next meeting will hold."
+        time13="10:05"
+        img4="src/assets/WhatsApp Image 2026-10-29 at 7.21.53 PM.jpeg"
+        h44="Ruth"
+        p24="Good afternoon everyone. Has anyone received the latest update?"
+        time4="12:15"
+        img51="src/assets/WhatsApp Image 2026-10-29 at 7.21.22 PM.jpeg"
+        h4name4="Mercy"
+        p34="Hello everyone! Please, I need your assistance with something."
+        time14="12:45"
+        img5="src/assets/WhatsApp Image 2026-10-29 at 7.20.50 PM.jpeg"
+        h45="Peace"
+        p25="Hi everyone, please let me know if there is any new information."
+        time5="13:10"
+        h4name5="Olamide"
+        Notify11="Alicia joined the group via invite link"
+        Notify12="Aisha joined the group via invite link"
+        img6="src/assets/WhatsApp Image 2026-10-29 at 7.20.50 PM (1).jpeg"
+        h46="Victoria"
+        p26="Hello ladies, how has your day been going?"
+        time6="14:05"
+        img7="src/assets/WhatsApp Image 2026-10-29 at 7.20.08 PM (1).jpeg"
+        h47="Precious"
+        p27="Good evening everyone. I hope you all had a productive day."
+        time7="17:20"
+        img8="src/assets/WhatsApp Image 2026-10-29 at 7.19.50 PM.jpeg"
+        h48="Jennifer"
+        p28="Hello everyone. Please, does anyone have the information we need?"
+        time8="18:10"
+        img9="src/assets/WhatsApp Image 2026-10-29 at 7.19.33 PM.jpeg"
+        h49="Debbie"
+        p29="Hi ladies, please remember to check the latest group update."
+        time9="19:05"
+        img10="src/assets/WhatsApp Image 2026-10-29 at 7.19.33 PM (2).jpeg"
+        h410="Glory"
+        p210="Good evening everyone. I hope we are all doing well."
+        time10="20:15"
+      />
+    </div>
+  );
+};
+
+export default TelegramChat;

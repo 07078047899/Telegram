@@ -1,0 +1,48 @@
+.all_chats {
+  width: 94%;
+  height: 7.2vh;
+  margin-left: 25px;
+  margin-top: 10px;
+  border: 1px solid #413c3c;
+  border-radius: 40px;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.all {
+  width: 20%;
+  height: 5vh;
+  border: 1px solid #413c3c;
+  border-radius: 25px;
+  margin-left: 6px;
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  background-color: rgb(50, 46, 71);
+}
+
+.all span {
+  color: white;
+  margin-left: 20px;
+  font-size: 20px;
+}
+
+.all p {
+  color: white;
+  border-radius: 15px;
+  width: 33px;
+  height: 50%;
+  padding: 0;
+  font-size: 15px;
+  font-weight: bold;
+  background-color: rgb(119, 97, 243);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.gem_icon {
+  font-size: 27px;
+  margin-left: 20px;
+}

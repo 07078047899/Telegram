@@ -1,0 +1,14 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.app_container {
+  width: 100%;
+  background: black;
+  height: 100vh;
+  display: flex;
+  flex-direction: row;
+  gap: 30px;
+}
